@@ -1,0 +1,1 @@
+På sidebaren finner du et felt som heter issues. Dersom du ønsker å lage en ny feature til appen, evt ønsker at appen skal kunne X ting, evt at det er en bug av Y type kan du opprette issue. Der skriver du ønskene dine og jeg prøver å svare raskest mulig.
