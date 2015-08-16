@@ -5,15 +5,26 @@ Repositoret er klart til å bygge, bare å laste ned/klone/forke og builde. Pros
 Forhåpentligvis lærer man seg opp design patterns, Android utvikling, refactoring og godt design med å bidra til dette prosjektet.
 
 Kilder og hint:
+
 [Design Patterns: Elements of Reusable Object-Oriented Software](http://www.amazon.com/dp/0201633612/?tag=stackoverfl08-20)
+
 [Javaspesifikke designpatterns av SUN](http://www.amazon.com/dp/0130935387/?tag=stackoverfl08-20)
+
 [TLDR: Github repo med design patterns implementert i java](https://github.com/iluwatar/java-design-patterns)
+
 Hint:
+
 [Fragments](http://developer.android.com/guide/components/fragments.html)
+
 [Nettverk i android](https://developer.android.com/training/basics/network-ops/index.html)
+
 [Best practices Google](http://developer.android.com/guide/practices/index.html)
+
 [Futureice Best practices](https://github.com/futurice/android-best-practices)
-_Dog les denne med en klype salt, enkelte områder er SVÆRT omdiskutable, kan spørre meg for mer info_
+
+_Dog les denne(Futureice) med en klype salt, enkelte områder er SVÆRT omdiskutable, kan spørre meg for mer info_
+
 For design:
+
 [Material design guide](https://www.google.com/design/spec/material-design/introduction.html)
 
